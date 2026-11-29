@@ -1,5 +1,14 @@
 = Changelog
 
+== v2.0.2 (2026-11-29)
+
+=== What's Changed
+
+* *`pace` column in `tsv/`*: removed the bracketed span number `(N)` (aligning with the documented `Fast=<start>-<end>` / `Slow=<start>-<end>` format), fixed sequential extraction of `<...>` and `>...<` so words between two fast stretches are no longer marked `Slow` (nor words between two slow stretches marked `Fast`), and realigned character ranges to `form`.
+* `csv-metadata.json` regenerated.
+
+link:https://github.com/KIParla/ParlaBZ/compare/v2.0.1...v2.0.2[Full Changelog]
+
 == v2.0.1 (2026-11-26)
 
 === What's Changed
