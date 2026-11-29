@@ -3,26 +3,26 @@
   "speakers": {
     "BZ001": {
       "TUs": 260,
-      "time": 413.323,
+      "time": 413.10899999999987,
       "tokens": 1363,
-      "tokens-ling": 1313,
+      "tokens-ling": 1310,
       "tokens-unk": 0,
       "tokens-anonym": 0,
-      "tokens-nvb": 27,
+      "tokens-nvb": 31,
       "tokens-pause": 22,
-      "tokens-err": 1,
+      "tokens-err": 0,
       "code-switching": 0
     },
     "BZ005": {
       "TUs": 507,
-      "time": 1586.8470000000018,
+      "time": 1586.6350000000018,
       "tokens": 4686,
-      "tokens-ling": 4614,
+      "tokens-ling": 4613,
       "tokens-unk": 4,
       "tokens-anonym": 2,
-      "tokens-nvb": 23,
+      "tokens-nvb": 28,
       "tokens-pause": 41,
-      "tokens-err": 2,
+      "tokens-err": 0,
       "code-switching": 0
     }
   },
@@ -30,13 +30,8 @@
   "removed_TUs": 0,
   "overlaps": 116,
   "WARNINGS": {
-    "SWITCHES": 127,
     "META_TAGS": 50,
-    "WORD_CORRECTIONS": 10,
-    "TRIM_PROSODICLINKS": 31,
-    "MISMATCHING_OVERLAPS": 18,
-    "UNEVEN_SPACES": 4,
-    "MOVED_BOUNDARIES": 32
+    "MISMATCHING_OVERLAPS": 18
   },
   "ERRORS": {
     "OVERLAPS:MISSING_ANNOTATION": 11,
@@ -116,27 +111,5 @@
       "text": "i sogni più strani penso di averli fatti in italiano."
     }
   ],
-  "ERROR_TOKENS": [
-    {
-      "tu_id": 296,
-      "speaker": "BZ001",
-      "span": "[h.:]",
-      "form": "h.:",
-      "context": "[h.:]"
-    },
-    {
-      "tu_id": 348,
-      "speaker": "BZ005",
-      "span": "di,.",
-      "form": "di,.",
-      "context": "storia della critica letteraria, lì poi si faceva un'analisi di,. h"
-    },
-    {
-      "tu_id": 497,
-      "speaker": "BZ005",
-      "span": "ortografiche,.",
-      "form": "ortografiche,.",
-      "context": "delle regole ortografiche,. h (.) eh: ai miei genitori per scrivere in rumeno, loro non le sanno."
-    }
-  ]
+  "ERROR_TOKENS": []
 }

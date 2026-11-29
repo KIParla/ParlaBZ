@@ -3,7 +3,7 @@
   "speakers": {
     "BZ001": {
       "TUs": 143,
-      "time": 412.55799999999994,
+      "time": 412.5539999999999,
       "tokens": 1500,
       "tokens-ling": 1443,
       "tokens-unk": 0,
@@ -15,14 +15,14 @@
     },
     "BZ002": {
       "TUs": 238,
-      "time": 819.6569999999994,
+      "time": 819.6509999999993,
       "tokens": 2743,
       "tokens-ling": 2663,
       "tokens-unk": 2,
       "tokens-anonym": 0,
-      "tokens-nvb": 13,
+      "tokens-nvb": 14,
       "tokens-pause": 64,
-      "tokens-err": 1,
+      "tokens-err": 0,
       "code-switching": 0
     }
   },
@@ -30,13 +30,8 @@
   "removed_TUs": 0,
   "overlaps": 94,
   "WARNINGS": {
-    "SWITCHES": 102,
     "META_TAGS": 17,
-    "MISMATCHING_OVERLAPS": 4,
-    "MOVED_BOUNDARIES": 4,
-    "TRIM_PROSODICLINKS": 2,
-    "WORD_CORRECTIONS": 3,
-    "UNEVEN_SPACES": 1
+    "MISMATCHING_OVERLAPS": 4
   },
   "ERRORS": {
     "UNBALANCED_GUESS": 2,
@@ -69,13 +64,6 @@
     }
   ],
   "ERROR_TOKENS": [
-    {
-      "tu_id": 101,
-      "speaker": "BZ002",
-      "span": "ritmo,.",
-      "form": "ritmo,.",
-      "context": "e adesso ri- mh penso fra poco inizierò anche sempre con l'università di pechino, il corso per l'hsk due perché era fatto bene e poi mi dà un po' più di ritmo,. h"
-    },
     {
       "tu_id": 277,
       "speaker": "BZ001",

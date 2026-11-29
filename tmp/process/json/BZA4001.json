@@ -3,7 +3,7 @@
   "speakers": {
     "BZ012": {
       "TUs": 266,
-      "time": 439.772,
+      "time": 439.532,
       "tokens": 1385,
       "tokens-ling": 1350,
       "tokens-unk": 11,
@@ -15,7 +15,7 @@
     },
     "BZ009": {
       "TUs": 419,
-      "time": 701.9409999999996,
+      "time": 701.6999999999996,
       "tokens": 2229,
       "tokens-ling": 2181,
       "tokens-unk": 11,
@@ -30,14 +30,8 @@
   "removed_TUs": 0,
   "overlaps": 125,
   "WARNINGS": {
-    "SWITCHES": 111,
     "META_TAGS": 39,
-    "WORD_CORRECTIONS": 4,
-    "TRIM_PROSODICLINKS": 50,
-    "MOVED_BOUNDARIES": 24,
-    "MISMATCHING_OVERLAPS": 30,
-    "SYMBOL_NOT_ALLOWED": 6,
-    "UNEVEN_SPACES": 3
+    "MISMATCHING_OVERLAPS": 30
   },
   "ERRORS": {
     "OVERLAPS:MISSING_ANNOTATION": 31,

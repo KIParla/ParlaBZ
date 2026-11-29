@@ -3,7 +3,7 @@
   "speakers": {
     "BX001": {
       "TUs": 391,
-      "time": 995.9839999999994,
+      "time": 995.8559999999993,
       "tokens": 2899,
       "tokens-ling": 2700,
       "tokens-unk": 17,
@@ -15,7 +15,7 @@
     },
     "BX002": {
       "TUs": 433,
-      "time": 957.7879999999993,
+      "time": 957.6219999999994,
       "tokens": 3001,
       "tokens-ling": 2826,
       "tokens-unk": 29,
@@ -27,7 +27,7 @@
     },
     "BX003": {
       "TUs": 278,
-      "time": 625.1840000000003,
+      "time": 625.0790000000003,
       "tokens": 1900,
       "tokens-ling": 1772,
       "tokens-unk": 19,
@@ -55,16 +55,8 @@
   "overlaps": 376,
   "WARNINGS": {
     "META_TAGS": 133,
-    "SWITCHES": 233,
     "MISMATCHING_OVERLAPS": 65,
-    "MOVED_BOUNDARIES": 64,
-    "MULTIPLE_SPACES": 4,
-    "UNEVEN_SPACES": 9,
-    "TRIM_PROSODICLINKS": 33,
-    "WORD_CORRECTIONS": 16,
-    "ACCENTS": 1,
-    "SYMBOL_NOT_ALLOWED": 1,
-    "EMPTY_SPANS": 2
+    "UNEVEN_SPACES": 8
   },
   "ERRORS": {
     "MISMATCHING_OVERLAPS": 30,

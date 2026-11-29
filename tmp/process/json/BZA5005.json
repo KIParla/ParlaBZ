@@ -3,7 +3,7 @@
   "speakers": {
     "BZ001": {
       "TUs": 312,
-      "time": 278.20599999999985,
+      "time": 277.5659999999999,
       "tokens": 936,
       "tokens-ling": 864,
       "tokens-unk": 6,
@@ -15,14 +15,14 @@
     },
     "BZ006": {
       "TUs": 828,
-      "time": 2361.950999999996,
-      "tokens": 8116,
-      "tokens-ling": 7925,
+      "time": 2361.3129999999956,
+      "tokens": 8114,
+      "tokens-ling": 7926,
       "tokens-unk": 3,
       "tokens-anonym": 2,
-      "tokens-nvb": 31,
+      "tokens-nvb": 32,
       "tokens-pause": 153,
-      "tokens-err": 2,
+      "tokens-err": 0,
       "code-switching": 0
     }
   },
@@ -31,14 +31,7 @@
   "overlaps": 236,
   "WARNINGS": {
     "META_TAGS": 74,
-    "SWITCHES": 237,
-    "TRIM_PROSODICLINKS": 61,
-    "MOVED_BOUNDARIES": 66,
-    "UNEVEN_SPACES": 4,
-    "WORD_CORRECTIONS": 4,
-    "MISMATCHING_OVERLAPS": 31,
-    "MULTIPLE_SPACES": 2,
-    "TRIM_PAUSES": 1
+    "MISMATCHING_OVERLAPS": 31
   },
   "ERRORS": {
     "OVERLAPS:MISSING_ANNOTATION": 15,
@@ -174,20 +167,5 @@
       "text": "mh=mh."
     }
   ],
-  "ERROR_TOKENS": [
-    {
-      "tu_id": 36,
-      "speaker": "BZ006",
-      "span": "]",
-      "form": "",
-      "context": "i miei studi sulle lin[gue. mi=] mi piaceva,"
-    },
-    {
-      "tu_id": 38,
-      "speaker": "BZ006",
-      "span": "<",
-      "form": "",
-      "context": "eh:: io studiavo allora, ho fatto >insomma (.) < dalle elementari il tedesco ovviamente, anzi dall'asilo, eh: l'inglese allora, (.) iniziava,"
-    }
-  ]
+  "ERROR_TOKENS": []
 }

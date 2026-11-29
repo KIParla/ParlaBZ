@@ -3,26 +3,26 @@
   "speakers": {
     "BZ001": {
       "TUs": 149,
-      "time": 297.85400000000016,
+      "time": 297.4670000000001,
       "tokens": 954,
-      "tokens-ling": 919,
+      "tokens-ling": 918,
       "tokens-unk": 0,
       "tokens-anonym": 0,
-      "tokens-nvb": 13,
+      "tokens-nvb": 15,
       "tokens-pause": 20,
-      "tokens-err": 2,
+      "tokens-err": 1,
       "code-switching": 0
     },
     "BZ009": {
       "TUs": 267,
-      "time": 1085.1360000000002,
+      "time": 1084.7469999999998,
       "tokens": 2891,
-      "tokens-ling": 2815,
+      "tokens-ling": 2816,
       "tokens-unk": 2,
       "tokens-anonym": 0,
-      "tokens-nvb": 3,
+      "tokens-nvb": 4,
       "tokens-pause": 69,
-      "tokens-err": 2,
+      "tokens-err": 0,
       "code-switching": 0
     }
   },
@@ -30,12 +30,7 @@
   "removed_TUs": 0,
   "overlaps": 81,
   "WARNINGS": {
-    "SWITCHES": 107,
-    "UNEVEN_SPACES": 4,
-    "TRIM_PROSODICLINKS": 68,
-    "MOVED_BOUNDARIES": 44,
     "META_TAGS": 16,
-    "MULTIPLE_SPACES": 1,
     "MISMATCHING_OVERLAPS": 14
   },
   "ERRORS": {
@@ -137,7 +132,7 @@
       "rule": "OVERLAPS:MISSING_ANNOTATION",
       "tu_id": 301,
       "speaker": "BZ001",
-      "text": "h."
+      "text": ".h"
     },
     {
       "rule": "OVERLAPS:MISSING_ANNOTATION",
@@ -214,32 +209,11 @@
   ],
   "ERROR_TOKENS": [
     {
-      "tu_id": 4,
-      "speaker": "BZ009",
-      "span": "aziende,.",
-      "form": "aziende,.",
-      "context": "diverse aziende,. h"
-    },
-    {
-      "tu_id": 92,
-      "speaker": "BZ001",
-      "span": "[t.sk",
-      "form": "t.sk",
-      "context": "[t.sk okay]."
-    },
-    {
       "tu_id": 134,
       "speaker": "BZ001",
       "span": "mh,.",
       "form": "mh,.",
       "context": "mh=mh,. tsk"
-    },
-    {
-      "tu_id": 372,
-      "speaker": "BZ009",
-      "span": "[t.sk",
-      "form": "t.sk",
-      "context": "[t.sk sì già eravamo] in una situazione non comodissima: e in più:, (.) quello è stato: quello è stato uno e,"
     }
   ]
 }
