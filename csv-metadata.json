@@ -185,7 +185,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -234,7 +234,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -345,7 +345,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -394,7 +394,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -505,7 +505,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -554,7 +554,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -665,7 +665,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -714,7 +714,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -825,7 +825,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -874,7 +874,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -985,7 +985,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -1034,7 +1034,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -1145,7 +1145,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -1194,7 +1194,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -1305,7 +1305,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -1354,7 +1354,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -1465,7 +1465,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -1514,7 +1514,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
@@ -1625,7 +1625,7 @@
             "name": "form",
             "titles": "form",
             "required": true,
-            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation."
+            "dc:description": "Normalized form: lowercase, no prolongations, no punctuation. For a same-speaker split word (`word~ ... ~word`), the head token carries the full joined word and the continuation token carries `_`. For a cross-speaker co-completion (`CoCompletes=<token_id>`), both tokens carry the complete word."
           },
           {
             "name": "lemma",
@@ -1674,7 +1674,7 @@
             "name": "transcription_feats",
             "titles": "transcription_feats",
             "null": "_",
-            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
+            "dc:description": "Pipe-separated: Intonation=X, Interrupted=Yes, Continues=<token_id>, CoCompletes=<token_id>, Truncated=Yes, Reduced=Yes, ProsodicLink=Yes, PauseAfter=Yes, Anonymized=Yes, Volume=X, Syllables=N. (`SpaceAfter=No` lives in `space_after`; variation features live in `code_variation`.)"
           },
           {
             "name": "space_after",
