@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.1.0 (2026-12-20)
+
+### Highlights
+- Updated CSVW schema (`csv-metadata.json`) to document `Continues=<token_id>` and `CoCompletes=<token_id>`.
+- Moved changelog to `CHANGELOG.md` and removed legacy Antora docs.
+
 ## v3.0.0 (2026-11-29)
 
 ### Breaking schema change (v2 `.vert.tsv`, 22 columns)
